@@ -29,7 +29,7 @@ c.LAMP Stack
 - Database: MySQL
 - Why Choose: The LAMP stack is one of the most established stacks and is highly reliable and cost-effective. It’s excellent for **content management systems** like WordPress or Joomla and is widely supported with hosting providers.
 
-d. Django Stack**
+d. Django Stack
 - Frontend: HTML/CSS with JavaScript libraries
 - Backend: Python with Django
 - Database: PostgreSQL or SQLite
